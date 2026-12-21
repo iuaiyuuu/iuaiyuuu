@@ -1,4 +1,4 @@
-<a href="https://204l.com"><img src="https://204l.com/og-image.png" alt="The 204L — Muhammad Abiyyu Rahman" width="100%"></a>
+<a href="https://204l.com"><img src="https://204l.com/newog-image.png" alt="The 204L — Muhammad Abiyyu Rahman" width="100%"></a>
 
 # Muhammad Abiyyu Rahman
 
@@ -28,9 +28,9 @@ Production systems, designed and delivered end to end:
 ## Public work
 
 - **[batch-pipeline-hadoop-spark](https://github.com/iuaiyuuu/batch-pipeline-hadoop-spark)**: Hadoop MapReduce vs Spark (RDD and DataFrame) on the NASA HTTP server log, comparing runtime, memory, and throughput.
-<!-- Open source (enable once the PRs are merged):
-- **Open source:** contributions to [Fanny – macOS Fan Control](https://github.com/ShahzaibAli02/Fanny-MacOs-FanControl): an Intel/T2 manual fan-speed fix ([#16](https://github.com/ShahzaibAli02/Fanny-MacOs-FanControl/pull/16)), CPU temperature in the menu bar ([#17](https://github.com/ShahzaibAli02/Fanny-MacOs-FanControl/pull/17)), and setuid-helper hardening ([#18](https://github.com/ShahzaibAli02/Fanny-MacOs-FanControl/pull/18)).
--->
+Open source (enable once the PRs are merged):
+Open source:** contributions to [Fanny – macOS Fan Control](https://github.com/ShahzaibAli02/Fanny-MacOs-FanControl): an Intel/T2 manual fan-speed fix ([#16](https://github.com/ShahzaibAli02/Fanny-MacOs-FanControl/pull/16)), CPU temperature in the menu bar ([#17](https://github.com/ShahzaibAli02/Fanny-MacOs-FanControl/pull/17)), and setuid-helper hardening ([#18](https://github.com/ShahzaibAli02/Fanny-MacOs-FanControl/pull/18)).
+
 
 Most of my work lives in deployed client systems, so this profile is only a small window into it.
 
