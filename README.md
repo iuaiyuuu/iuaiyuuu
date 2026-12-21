@@ -1,7 +1,5 @@
 <a href="https://204l.com"><img src="https://204l.com/newog-image.png" alt="The 204L — Muhammad Abiyyu Rahman" width="100%"></a>
 
-# Muhammad Abiyyu Rahman
-
 **System Architecture · Secure Development · IT Governance**
 
 > I care more about how a system holds up over time than how impressive it looks on paper.
